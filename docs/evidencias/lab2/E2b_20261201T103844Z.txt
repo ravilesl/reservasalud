@@ -1,0 +1,6 @@
+== EVIDENCIA E2b · alumno=E099 · repo=ravilesl/reservasalud · rama=main · commit=4c329e8 · hora=2026-12-01T10:38:44Z
+== QUÉ DEMUESTRA: Ruleset activo en el repositorio
+== ORDEN: gh api repos/{owner}/{repo}/rulesets
+
+[{"id":28466846,"name":"main protegida","target":"branch","source_type":"Repository","source":"ravilesl/reservasalud","enforcement":"active","node_id":"RRS_lACqUmVwb3NpdG9yec5YHY9szgGyXp4","_links":{"self":{"href":"https://api.github.com/repos/ravilesl/reservasalud/rulesets/28466846"},"html":{"href":"https://github.com/ravilesl/reservasalud/rules/28466846"}},"created_at":"2026-12-01T11:22:22.827+01:00","updated_at":"2026-12-01T11:22:22.859+01:00"}]
+== CÓDIGO DE SALIDA: 0
